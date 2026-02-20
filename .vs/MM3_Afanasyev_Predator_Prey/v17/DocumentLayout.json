@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sokol\\Desktop\\MM3_Afanasyev_Predator_Prey\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C29AC6F-995A-41A6-A760-23C94A998370}|MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey.csproj|c:\\users\\sokol\\desktop\\mm3_afanasyev_predator_prey\\mm3_afanasyev_predator_prey\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C29AC6F-995A-41A6-A760-23C94A998370}|MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey.csproj|solutionrelative:mm3_afanasyev_predator_prey\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C29AC6F-995A-41A6-A760-23C94A998370}|MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey.csproj|c:\\users\\sokol\\desktop\\mm3_afanasyev_predator_prey\\mm3_afanasyev_predator_prey\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8C29AC6F-995A-41A6-A760-23C94A998370}|MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey.csproj|solutionrelative:mm3_afanasyev_predator_prey\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\sokol\\Desktop\\MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MM3_Afanasyev_Predator_Prey\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\sokol\\Desktop\\MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey\\MainWindow.axaml",
+              "RelativeToolTip": "MM3_Afanasyev_Predator_Prey\\MainWindow.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-20T15:35:43.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\sokol\\Desktop\\MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MM3_Afanasyev_Predator_Prey\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\sokol\\Desktop\\MM3_Afanasyev_Predator_Prey\\MM3_Afanasyev_Predator_Prey\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MM3_Afanasyev_Predator_Prey\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvwEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T15:35:42.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

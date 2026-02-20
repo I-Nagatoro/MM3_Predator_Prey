@@ -1,0 +1,52 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:lc="clr-namespace:LiveChartsCore.SkiaSharpView.Avalonia;assembly=LiveChartsCore.SkiaSharpView.Avalonia"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        d:DesignWidth="1200"
+        d:DesignHeight="800"
+        Height="970"
+        x:Class="MM3_Afanasyev_Predator_Prey.MainWindow"
+        Title="Модель хищник-жертва (Вариант 1: Амурский тигр - кабан)">
+  <StackPanel Spacing="10" Margin="10">
+    <Border Background="#2C3E50" Padding="10" CornerRadius="5">
+      <TextBlock Text="Модель Вольтерра-Лотки для системы Амурский тигр - кабан"
+                 FontSize="20"
+                 FontWeight="Bold"
+                 HorizontalAlignment="Center"/>
+    </Border>
+    <Border Padding="10" CornerRadius="5">
+      <StackPanel Spacing="5">
+        <TextBlock Text="Параметры модели: ε=0.72, β=0.15, α=0.0125, δ=0.009"
+                   FontSize="14"/>
+        <TextBlock Text="Стационарные точки: x*=16.67, y*=57.60"
+                   FontSize="14"/>
+        <TextBlock Text="Начальные условия: x0=700, y0=200"
+                   FontSize="14"/>
+      </StackPanel>
+    </Border>
+    <Border Padding="10" CornerRadius="5" BorderBrush="#BDC3C7" BorderThickness="1">
+      <StackPanel Spacing="5">
+        <TextBlock Text="Динамика популяций по времени"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+        <lc:CartesianChart x:Name="TimeChart"
+                          LegendPosition="Right"
+                          Height="350"/>
+      </StackPanel>
+    </Border>
+    <Border Padding="10" CornerRadius="5" BorderBrush="#BDC3C7" BorderThickness="1">
+      <StackPanel Spacing="5">
+        <TextBlock Text="Фазовый портрет системы"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+        <lc:CartesianChart x:Name="PhaseChart"
+                          LegendPosition="Right"
+                          Height="350"/>
+      </StackPanel>
+    </Border>
+  </StackPanel>
+</Window>
